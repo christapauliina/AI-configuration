@@ -59,10 +59,11 @@ export default defineConfig({
           ]
         },
         {
-          text: 'Frameworks (in progress)' 
-        },
-        {
-          text: 'Use cases (in progress)' ,
+          text: 'Use Cases',
+          link: '/llm-configuration/use-cases/index',
+          items: [
+            { text: '01. Token-Efficient Power BI MCP', link: '/llm-configuration/use-cases/01.token-efficient-powerbi-mcp' }
+          ]
         }
       ]
     }
