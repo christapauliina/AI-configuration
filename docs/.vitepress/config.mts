@@ -54,7 +54,7 @@ export default defineConfig({
             { text: '04. Agent - Tools', link: '/llm-configuration/configurations/04.agent-tools' },
             { text: '05. Agent - MCP', link: '/llm-configuration/configurations/05.agent-mcp' },
             { text: '06. Advanced - Multi-Agent Orchestration', link: '/llm-configuration/configurations/06.advanced-orchestration' },
-            { text: '07. Advanced - Rag', link: '/llm-configuration/configurations/07.advanced-rag' },
+            { text: '07. Advanced - RAG', link: '/llm-configuration/configurations/07.advanced-rag' },
             { text: '08. Advanced - Fine Tuning', link: '/llm-configuration/configurations/08.advanced-finetune' }
           ]
         },
@@ -62,7 +62,16 @@ export default defineConfig({
           text: 'Use Cases',
           link: '/llm-configuration/use-cases/index',
           items: [
-            { text: '01. Token-Efficient Power BI MCP', link: '/llm-configuration/use-cases/01.token-efficient-powerbi-mcp' }
+            {
+              text: '01. Token-Efficient Power BI MCP',
+              link: '/llm-configuration/use-cases/01-powerbi-mcp/index',
+              collapsed: true,
+              items: [
+                { text: 'Technical Foundation', link: '/llm-configuration/use-cases/01-powerbi-mcp/01.technical-foundation' },
+                { text: 'NL to Verified DAX', link: '/llm-configuration/use-cases/01-powerbi-mcp/02.nl-to-dax' },
+                { text: 'Planned Phases', link: '/llm-configuration/use-cases/01-powerbi-mcp/03.planned-phases' }
+              ]
+            }
           ]
         }
       ]
